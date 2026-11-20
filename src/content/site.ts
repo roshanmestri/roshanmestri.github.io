@@ -18,7 +18,7 @@ export const profile = {
 export const stats = [
   { value: "9M+", label: "people on the platform I work on" },
   { value: "12", label: "insurance organizations served" },
-  { value: "100K+", label: "daily active users on my portal" },
+  { value: "100K+", label: "daily active users on portal" },
   { value: "20+", label: "feature modules I've shipped" },
 ];
 
