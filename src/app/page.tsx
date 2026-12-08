@@ -18,11 +18,9 @@ export default function Home() {
       <Header />
       <main id="main">
         <Hero />
-        <div className="mx-auto max-w-6xl px-4 sm:px-6">
-          <Gathr />
-          <Experience />
-          <Skills />
-        </div>
+        <Gathr />
+        <Experience />
+        <Skills />
         <Contact />
       </main>
       <footer className="mx-auto max-w-6xl px-4 py-8 text-sm text-muted sm:px-6">

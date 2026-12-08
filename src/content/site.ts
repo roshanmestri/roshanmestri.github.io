@@ -4,8 +4,9 @@ export const profile = {
   name: "Roshan Mestri",
   role: "Senior Front-End Engineer",
   company: "FynTune",
+  tag: "frontendholic", // handwritten on the wall in the desk illustration
   headline: "Hi, I'm Roshan. I build the frontend of an insurance platform used by",
-  headlineMark: "9M+ people.", // shown with a marker stroke
+  headlineMark: "9M+ people.", // shown with a hand-drawn underline
   intro:
     "I've been writing React and React Native for 4+ years, and these days I also plan and release a lot of what our team ships at FynTune. Outside work I build my own apps from the database up. The latest one, Gathr, is live.",
   email: "roshanmestri1999@gmail.com",

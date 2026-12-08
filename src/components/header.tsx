@@ -10,7 +10,7 @@ const nav = [
 
 export function Header() {
   return (
-    <header className="sticky top-0 z-10 border-b border-border bg-bg/80 backdrop-blur">
+    <header className="deep sticky top-0 z-10">
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-4 px-4 sm:px-6">
         <a href="#top" className="font-semibold tracking-tight">
           {profile.name.split(" ")[0]}

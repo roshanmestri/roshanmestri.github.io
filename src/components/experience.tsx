@@ -5,6 +5,7 @@ export function Experience() {
   return (
     <Section
       id="experience"
+      tinted
       title="Where I've worked"
       intro="From shipping modules to owning how the frontend is planned, built and released."
     >

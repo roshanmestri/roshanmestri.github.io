@@ -3,7 +3,7 @@ import { GitHubIcon, LinkedInIcon, MailIcon } from "./icons";
 
 export function Contact() {
   return (
-    <section id="contact" aria-labelledby="contact-title" className="bg-tint-yellow">
+    <section id="contact" aria-labelledby="contact-title" className="deep">
       <div className="mx-auto max-w-6xl px-4 py-14 sm:px-6 sm:py-20">
         <h2 id="contact-title" className="text-2xl font-semibold tracking-tight sm:text-3xl">
           Get in touch

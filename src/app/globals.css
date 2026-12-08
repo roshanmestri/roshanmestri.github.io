@@ -4,31 +4,38 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 :root {
-  --bg: #fbfbfd;
+  --bg: #fcfdfb;
   --surface: #ffffff;
-  --fg: #0f1222;
-  --muted: #5b6075;
-  --border: #e4e6ee;
-  --accent: #2b59ff;
+  --fg: #14231c;
+  --muted: #54635a;
+  --border: #dde5dc;
+  --accent: #1f6b4a;
   --accent-fg: #ffffff;
-  --accent-soft: #eaf0ff;
-  --marker: #ffd84d;
-  --tint-blue: #e6eeff;
-  --tint-yellow: #fff3c9;
+  --tint: #eaf2e8;
 }
 
 .dark {
-  --bg: #0a0c14;
-  --surface: #11141f;
-  --fg: #eceef6;
-  --muted: #9aa0b8;
-  --border: #23283a;
-  --accent: #6d8bff;
-  --accent-fg: #0a0c14;
-  --accent-soft: #171d36;
-  --marker: #8a6a00;
-  --tint-blue: #101732;
-  --tint-yellow: #221d0e;
+  --bg: #0c120f;
+  --surface: #141d18;
+  --fg: #ecf2ed;
+  --muted: #9fb0a5;
+  --border: #26332b;
+  --accent: #8fd0a8;
+  --accent-fg: #0c120f;
+  --tint: #101914;
+}
+
+/* Deep green bands (header, hero, contact). Same in both themes: everything inside picks up these values. */
+.deep {
+  --bg: #12372a;
+  --surface: #1b4435;
+  --fg: #f7faf4;
+  --muted: #bfd3c5;
+  --border: #376351;
+  --accent: #f6d365;
+  --accent-fg: #14231c;
+  background: var(--bg);
+  color: var(--fg);
 }
 
 @theme inline {
@@ -39,11 +46,10 @@
   --color-border: var(--border);
   --color-accent: var(--accent);
   --color-accent-fg: var(--accent-fg);
-  --color-accent-soft: var(--accent-soft);
-  --color-tint-blue: var(--tint-blue);
-  --color-tint-yellow: var(--tint-yellow);
+  --color-tint: var(--tint);
   --font-sans: var(--font-plex-sans);
   --font-mono: var(--font-plex-mono);
+  --font-hand: var(--font-caveat);
 }
 
 html {
@@ -64,13 +70,6 @@ body {
 ::selection {
   background: var(--accent);
   color: var(--accent-fg);
-}
-
-/* Highlighter stroke behind the lower part of the text. */
-.marker {
-  text-decoration: underline 0.3em var(--marker);
-  text-decoration-skip-ink: none;
-  text-underline-offset: -0.12em;
 }
 
 @media (prefers-reduced-motion: reduce) {

@@ -101,7 +101,7 @@ export function Gathr() {
       <div className="mt-10 grid items-start gap-4 lg:grid-cols-[1fr_auto]">
         <BrowserShot {...gathr.screens.home} priority />
         <figure className="mx-auto w-48 sm:w-56">
-          <div className="overflow-hidden rounded-[2rem] border-[6px] border-[#0d1020] bg-[#0d1020] dark:border-[#23283a]">
+          <div className="overflow-hidden rounded-[2rem] border-[6px] border-[#14231c] bg-[#14231c] dark:border-[#26332b]">
             <Image
               src={gathr.screens.mobile.src}
               width={gathr.screens.mobile.width}
