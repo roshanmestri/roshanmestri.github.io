@@ -2,28 +2,21 @@ import type { ReactNode } from "react";
 
 export function Section({
   id,
-  label,
   title,
   intro,
   children,
 }: {
   id: string;
-  label: string;
   title: string;
   intro?: string;
   children: ReactNode;
 }) {
   return (
-    <section id={id} aria-labelledby={`${id}-title`} className="py-14 sm:py-20">
-      <div className="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between sm:gap-10">
-        <div>
-          <p className="font-mono text-xs font-medium uppercase tracking-widest text-accent">{label}</p>
-          <h2 id={`${id}-title`} className="mt-2 text-3xl font-semibold tracking-tight text-balance sm:text-4xl">
-            {title}
-          </h2>
-        </div>
-        {intro && <p className="max-w-sm text-muted sm:text-right">{intro}</p>}
-      </div>
+    <section id={id} aria-labelledby={`${id}-title`} className="border-t border-border py-14 first:border-t-0 sm:py-20">
+      <h2 id={`${id}-title`} className="text-2xl font-semibold tracking-tight text-balance sm:text-3xl">
+        {title}
+      </h2>
+      {intro && <p className="mt-2 max-w-2xl text-muted">{intro}</p>}
       <div className="mt-8">{children}</div>
     </section>
   );
@@ -41,15 +34,15 @@ export function Chip({ children, small = false }: { children: ReactNode; small?:
 
 export function Card({ children, className = "" }: { children: ReactNode; className?: string }) {
   return (
-    <div className={`rounded-2xl border border-border bg-surface transition-colors hover:border-accent/50 ${className}`}>
+    <div className={`rounded-xl border border-border bg-surface ${className}`}>
       {children}
     </div>
   );
 }
 
 const linkStyles = {
-  primary: "bg-accent text-accent-fg shadow-lg shadow-accent/25 hover:-translate-y-0.5",
-  secondary: "border border-border bg-surface text-fg hover:border-accent hover:-translate-y-0.5",
+  primary: "bg-accent text-accent-fg hover:opacity-90",
+  secondary: "border border-border bg-surface text-fg hover:border-fg/40",
 };
 
 export function ButtonLink({

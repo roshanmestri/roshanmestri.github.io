@@ -4,9 +4,10 @@ export const profile = {
   name: "Roshan Mestri",
   role: "Senior Front-End Engineer",
   company: "FynTune",
-  headline: ["Interfaces for 9M+ people.", "Full-stack apps of my own."],
+  headline: "Hi, I'm Roshan. I build the frontend of an insurance platform used by",
+  headlineMark: "9M+ people.", // shown with a marker stroke
   intro:
-    "I'm Roshan. For 4+ years I've turned complicated business rules into web and mobile apps that feel simple, in React and React Native. At FynTune I plan, design and ship large parts of an insurance platform. On my own time, I build full-stack products end to end.",
+    "I've been writing React and React Native for 4+ years, and these days I also plan and release a lot of what our team ships at FynTune. Outside work I build my own apps from the database up. The latest one, Gathr, is live.",
   email: "roshanmestri1999@gmail.com",
   github: "https://github.com/roshanmestri",
   linkedin: "https://www.linkedin.com/in/roshan-mestri-256b19134/",
@@ -15,22 +16,13 @@ export const profile = {
   siteUrl: "https://roshanmestri.github.io",
 };
 
-export const stats = [
-  { value: "9M+", label: "people on the platform I work on" },
-  { value: "12", label: "insurance organizations served" },
-  { value: "100K+", label: "daily active users on portal" },
-  { value: "20+", label: "feature modules I've shipped" },
-];
-
 export const gathr = {
   name: "Gathr",
   tagline: "Find people nearby for football, treks or a jam session, then actually meet them.",
   summary:
     "A personal side project, separate from my work at FynTune. My day job is the frontend; Gathr is where I went past it, into the database, server logic, auth, tests, CI and a production deploy.",
   ai: {
-    title: "Where AI helped",
-    text: "I used AI as a thinking partner while planning Gathr: sketching the screens, shaping the app's structure, sharpening the idea and weighing tech stacks before picking one. I made the final calls and took it through testing to production.",
-    areas: ["Wireframes", "App structure", "Idea refinement", "Stack selection"],
+    text: "I used it while planning, to sketch screens, shape the app's structure and compare tech stacks. The decisions, testing and getting it to production were on me.",
   },
   live: "https://gathr-meetup.vercel.app",
   repo: "https://github.com/roshanmestri/People-Pulse-Web",
@@ -140,25 +132,14 @@ export const fyntune = {
     {
       title: "Senior Front-End Engineer",
       period: "Feb 2025 – Present",
-      current: true,
-      summary: "Took on planning, technical design and releases, and drove platform upgrades across the codebase.",
-      highlights: [
-        { value: "4", label: "platform-wide upgrades" },
-        { value: "2", label: "app stores I release to" },
-        { value: "12", label: "organizations on the platform" },
-      ],
+      summary:
+        "Took on sprint planning, technical design and releases to web, Google Play and the App Store, and led four upgrades that touched the whole codebase.",
     },
     {
       title: "Front-End Engineer",
       period: "Feb 2023 – Jan 2025",
-      current: false,
       summary:
-        "Built the portal's core journeys, including claim submission, the Health Library and navigation, and took them to mobile with React Native.",
-      highlights: [
-        { value: "20+", label: "feature modules shipped" },
-        { value: "100K+", label: "daily active users" },
-        { value: "20%", label: "less state-transfer delay" },
-      ],
+        "Shipped 20+ modules of a portal with 100K+ daily users, including claim submission, the Health Library and navigation, and took them to mobile with React Native.",
     },
   ],
   stack: ["React", "React Native", "TypeScript", "JavaScript", "Vite", "React Router", "Play Console", "App Store Connect"],

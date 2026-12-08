@@ -12,6 +12,9 @@
   --accent: #2b59ff;
   --accent-fg: #ffffff;
   --accent-soft: #eaf0ff;
+  --marker: #ffd84d;
+  --tint-blue: #e6eeff;
+  --tint-yellow: #fff3c9;
 }
 
 .dark {
@@ -23,6 +26,9 @@
   --accent: #6d8bff;
   --accent-fg: #0a0c14;
   --accent-soft: #171d36;
+  --marker: #8a6a00;
+  --tint-blue: #101732;
+  --tint-yellow: #221d0e;
 }
 
 @theme inline {
@@ -34,8 +40,10 @@
   --color-accent: var(--accent);
   --color-accent-fg: var(--accent-fg);
   --color-accent-soft: var(--accent-soft);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-tint-blue: var(--tint-blue);
+  --color-tint-yellow: var(--tint-yellow);
+  --font-sans: var(--font-plex-sans);
+  --font-mono: var(--font-plex-mono);
 }
 
 html {
@@ -58,51 +66,15 @@ body {
   color: var(--accent-fg);
 }
 
-/* Faint grid behind the hero, fading out toward the edges. */
-.bg-grid {
-  background-image:
-    linear-gradient(to right, var(--border) 1px, transparent 1px),
-    linear-gradient(to bottom, var(--border) 1px, transparent 1px);
-  background-size: 44px 44px;
-  mask-image: radial-gradient(ellipse 70% 60% at 50% 0%, #000 40%, transparent 100%);
-}
-
-.text-gradient {
-  background: linear-gradient(100deg, var(--accent) 10%, #8b5cf6 60%, #06b6d4 100%);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
-}
-
-@keyframes marquee {
-  to {
-    transform: translateX(-50%);
-  }
-}
-
-.animate-marquee {
-  animation: marquee 40s linear infinite;
-}
-
-@keyframes pulse-ring {
-  0% {
-    box-shadow: 0 0 0 0 color-mix(in srgb, #22c55e 60%, transparent);
-  }
-  100% {
-    box-shadow: 0 0 0 8px transparent;
-  }
-}
-
-.animate-pulse-ring {
-  animation: pulse-ring 1.8s ease-out infinite;
+/* Highlighter stroke behind the lower part of the text. */
+.marker {
+  text-decoration: underline 0.3em var(--marker);
+  text-decoration-skip-ink: none;
+  text-underline-offset: -0.12em;
 }
 
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
-  }
-  .animate-marquee,
-  .animate-pulse-ring {
-    animation: none;
   }
 }

@@ -22,10 +22,10 @@ export default function Home() {
           <Gathr />
           <Experience />
           <Skills />
-          <Contact />
         </div>
+        <Contact />
       </main>
-      <footer className="mx-auto max-w-6xl px-4 pb-10 text-sm text-muted sm:px-6">
+      <footer className="mx-auto max-w-6xl px-4 py-8 text-sm text-muted sm:px-6">
         © {new Date().getFullYear()} {profile.name}. Built with Next.js, hosted on GitHub Pages.
       </footer>
     </>
